@@ -70,4 +70,9 @@ Send a data byte to the display. Example writing uppercase A at the cursor posit
  $ smlcd dtwr 65
 ```
 
+### ```txtwr```
+Write a text at the cursor position. This command does not check if you overflow the line size. Example:
+```bash
+smlcd txtwr tex1 tex2
+```
    
