@@ -37,12 +37,12 @@ Firmware ver 02.00
 ```
 
 ### ```cmdwr```
-Send a command to the display, for example if you need to clear dispaly you send the command 1:
+Send a command byte to the display, for example if you need to clear display you send the command 1:
 ```bash
 $ smlcd cmdwr 1
 ```
-This option is useful for initialize the display also. The initialization procedure is specific to each display type. Please refere to yur LCD display datasheet for initialization list of commands and timing.
-Below an example of shell script file for initialisation of a 4 line display, no cursor, normal writing direction:
+This option is useful for initialize the display also. The initialization procedure is specific to each display type. Please refer to your LCD display datasheet for initialization list of commands and timing.
+Below an example of shell script file for initialization of a 4 line display, no cursor, normal writing direction:
 ```bash
 #!/bin/bash
 
@@ -63,3 +63,11 @@ smlcd blwr 50
 #replace the folowing line with your greetings message
 smlcd txtwr Sequent LCD Adapter
 ```
+
+### ```dtwr```
+Send a data byte to the display. Example writing uppercase A at the cursor position:
+```bash
+ $ smlcd dtwr 65
+```
+
+   
