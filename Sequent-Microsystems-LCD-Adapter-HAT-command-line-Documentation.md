@@ -1,3 +1,5 @@
+# ```smlcd```
+
 The ```smlcd``` command line interface is created to access all the features of the Sequent Microsystems LCD Adapter HAT. A complete help of the command is shown by running the ```-h``` option. 
 Below a list of the avilable command options:
 
