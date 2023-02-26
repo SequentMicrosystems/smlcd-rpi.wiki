@@ -1,0 +1,1 @@
+![](https://github.com/SequentMicrosystems/smlcd-rpi/blob/main/pictures/sequent.jpg)
