@@ -100,7 +100,20 @@ Read pushbutton state, format  ```smlcd swrd <switch>``` read single push button
 $ smlcd swrd 1
 ```
 ### ```swird```
-The card generate an interrupt on Raspberry GPIO26 if a pushbutton is pressed or rotary encoder has been moved. This command reads the source or sources  of the interrupt that has been generated. Once you read the interrupt sources they are automatically cleared. Run ```smlcd swird``` if you wish to read all interrupt sources as a bitmap, bits 0 to 6 represents pushbuttons and bit 7 represent the encoder. Run ```smlcd swird <channel>``` if you wish to check one pushbutton has generated the interrupt. This last usage option has the disadvantage that will clear all interrupt sources.
+The card generate an interrupt on Raspberry GPIO26 if a pushbutton is pressed or rotary encoder has been moved. This command reads the source or sources  of the interrupt that has been generated. Once you read the interrupt sources they are automatically cleared. Run ```smlcd swird``` if you wish to read all interrupt sources as a bitmap, bits 0 to 5 represents pushbuttons and bit 7 represent the encoder. Run ```smlcd swird <channel>``` if you wish to check if one pushbutton has generated the interrupt. This last usage option has the disadvantage that will clear all interrupt sources.
+
+### ```rotrd```
+Read the encoder accumulated value as an 16 bits signed integer. 
+```bash
+$ smlcd rotrd
+```
+
+### ```rotrst```
+Reset the encoder accumulated value.
+```bash
+$ smlcd rotrst
+```
+
 
 
  
